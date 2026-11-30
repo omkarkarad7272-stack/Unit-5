@@ -4,7 +4,7 @@
 
 Extends the Student Record and Academic Management System into an analytics application: it **imports, cleans, analyses and visualises** academic records with NumPy, Pandas, Matplotlib and Seaborn and produces a one-page **Academic Performance Dashboard**.
 
-- **Author:** Khushi Pansare (Roll No. 48)
+- **Author:** Omkar Maruti Karad (Roll No.15)
 - **Python:** 3.9+ · **Libraries:** numpy, pandas, matplotlib, seaborn, tabulate
 
 > **About the data:** `data/raw/students_raw.csv` is a **synthetic**, reproducible dataset (150 students, 5 subjects, seed 48) with deliberately planted problems — missing values, duplicates, out-of-range marks, inconsistent text. It stands in for the CSV exported by the Unit 4 system (`marks_export.csv`). No real student data is used.
